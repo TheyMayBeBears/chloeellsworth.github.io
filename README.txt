@@ -1,0 +1,1 @@
+Open index.html to view the portfolio. Keep all four HTML files in the same folder. Replace Your Name, example biography, project content, and the LinkedIn/GitHub profile links before publishing. No external libraries required.
